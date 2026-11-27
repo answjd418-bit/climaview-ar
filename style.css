@@ -5373,3 +5373,14 @@ body[data-ar-graphics="on"][data-selected-risk="air"] .air-hand-status{opacity:1
 .ar-toggle-off { color: rgba(255,255,255,.72); }
 .ar-toggle[data-active="off"] .ar-toggle-on { color: rgba(255,255,255,.72); }
 .ar-toggle[data-active="off"] .ar-toggle-off { color: #fff; }
+
+/* V25: active capsule includes AR with ON or OFF, respectively. */
+.ar-toggle .ar-toggle-indicator {
+  left: 7px;
+  width: calc((100% - 14px) * 2 / 3);
+  transition: left .25s ease;
+}
+.ar-toggle[data-active="off"] .ar-toggle-indicator {
+  left: calc(7px + (100% - 14px) / 3);
+  width: calc((100% - 14px) * 2 / 3);
+}
